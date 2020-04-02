@@ -1,5 +1,3 @@
-# Useful links
-
 1. [How to check if two given line segments intersect](https://www.geeksforgeeks.org/check-if-two-given-line-segments-intersect/)
 2. [Convex partitioning of a polygon into smaller number of pieces with lowest memory consumption](https://www.researchgate.net/publication/315599808_Convex_partitioning_of_a_polygon_into_smaller_number_of_pieces_with_lowest_memory_consumption)
 3. [Hertel-Melhorn's partition algorithm](http://www.dma.fi.upm.es/recursos/aplicaciones/geometria_computacional_y_grafos/web/piezas_convexas/algoritmo_i_Partic.html)
