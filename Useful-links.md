@@ -8,5 +8,5 @@
 sums](https://users.cs.duke.edu/~pankaj/publications/papers/poly-mink.pdf)
 6. [Fast algorithm for polygon decomposition](https://www.researchgate.net/publication/3222811_Fast_algorithm_for_polygon_decomposition)
 7. [An algorithm for covering polygons with rectangles](https://www.sciencedirect.com/science/article/pii/S0019995884800121)
-8. [Геометрическое модеоирование и компьютерная графика](Files/Vasilkov.pdf "Vasilkov")
+8. [Геометрическое моделирование и компьютерная графика (PDF file)](Files/Vasilkov.pdf "Vasilkov")
 
